@@ -1,0 +1,23 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 배경 원 -->
+  <circle cx="40" cy="40" r="38" fill="#2563EB" stroke="#1E40AF" stroke-width="2"/>
+  
+  <!-- AI 아이콘 (뇌 모양) -->
+  <path d="M30 35C30 30 32 28 35 28C38 28 40 30 40 35V45C40 50 38 52 35 52C32 52 30 50 30 45V35Z" fill="white" opacity="0.9"/>
+  <path d="M50 35C50 30 48 28 45 28C42 28 40 30 40 35V45C40 50 42 52 45 52C48 52 50 50 50 45V35Z" fill="white" opacity="0.9"/>
+  
+  <!-- 연결선 (신경망) -->
+  <line x1="35" y1="35" x2="45" y2="35" stroke="white" stroke-width="2" opacity="0.7"/>
+  <line x1="35" y1="40" x2="45" y2="40" stroke="white" stroke-width="2" opacity="0.7"/>
+  <line x1="35" y1="45" x2="45" y2="45" stroke="white" stroke-width="2" opacity="0.7"/>
+  
+  <!-- 작은 점들 (데이터 포인트) -->
+  <circle cx="25" cy="30" r="2" fill="white" opacity="0.8"/>
+  <circle cx="55" cy="30" r="2" fill="white" opacity="0.8"/>
+  <circle cx="25" cy="50" r="2" fill="white" opacity="0.8"/>
+  <circle cx="55" cy="50" r="2" fill="white" opacity="0.8"/>
+  
+  <!-- 텍스트 -->
+  <text x="40" y="68" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="white" text-anchor="middle">AI</text>
+</svg>
+

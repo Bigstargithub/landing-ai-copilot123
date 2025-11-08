@@ -1,0 +1,43 @@
+product:
+  idea: "AI 창업 코파일럿 - 초보 창업자를 위한 AI 기반 사업 가이드"
+  goal: "창업 초보자가 아이디어부터 검증, 실행까지 명확한 방향을 제시받아 빠르게 시작할 수 있도록 돕는다"
+  user:
+    target: "창업을 준비하는 초보 창업자, 사업 아이디어는 있지만 어디서부터 시작해야 할지 막막한 사람"
+    problem: "어디서부터 시작해야 할지 모르고, 검증 방법을 몰라 시간과 비용을 낭비하며, 구체적인 실행 계획이 없어 막막함"
+    desired_emotion: "명확한 방향성을 얻고, 자신감을 가지고 한 걸음씩 나아갈 수 있다는 안도감과 기대감"
+  logo: "/logo.svg"
+  logo_location: "public/logo.svg (Next.js 프로젝트의 경우 반드시 public 디렉토리에 위치)"
+  video_url: ""
+
+page_structure:
+  - "Hero 섹션: 문제 공감과 가치 제안 (첫 화면에서 전달)"
+  - "Feature/Value 섹션: 사용자가 얻는 이점"
+  - "Proof 섹션: 후기나 신뢰 요소 (필요 시), video_url이 있을 경우 사용"
+  - "CTA 섹션: 구체적인 행동 유도 (Google Sheets 연동 폼)"
+
+cta_config:
+  type: "google_sheets_form"
+  description: "사용자 정보를 Google Sheets로 수집"
+  fields:
+    - "이름 (필수)"
+    - "이메일 (필수)"
+    - "전화번호 (선택)"
+  google_sheets_url: "프로젝트 시작 시 제공"
+  submit_message: "감사합니다! 곧 연락드리겠습니다."
+
+rules:
+  - "모든 문장은 사용자의 입장에서 작성한다."
+  - "기술 설명보다는 ‘이 페이지를 통해 무엇을 얻는가’를 강조한다."
+  - "복잡한 기능 대신 단순하고 시각적으로 명확한 구조를 유지한다."
+  - "CTA는 페이지 내에서 한 가지로 통일한다."
+  - "한눈에 이해되는 문장과 이미지로 전달한다."
+  
+
+style:
+  tone: "간결하고 따뜻한 한국어, 누구나 이해할 수 있는 표현"
+  design_direction: "깔끔하고 집중도 높은 단일 화면, 여백과 대비를 충분히 활용"
+  main_logo: "logo.svg를 반드시 public/ 디렉토리에 배치하고 /logo.svg 경로로 사용"
+
+output:
+  format: "랜딩페이지 섹션 구성, 카피 문장, 시각적 배치 아이디어"
+  focus: "방문자가 즉시 이해하고 행동하도록 돕는 결과물"
